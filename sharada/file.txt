@@ -1,0 +1,2 @@
+hi hellogit config --global user.email mgsharada211@gmail.com!
+hi hello Git!
